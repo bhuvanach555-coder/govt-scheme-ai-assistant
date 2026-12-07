@@ -1,0 +1,29 @@
+[
+  {
+    "scheme_name": "PM Mudra Yojana (PMMY)",
+    "category": "Self-Employment / Business",
+    "target_group": "Small business owners, Artisans, Women entrepreneurs",
+    "eligibility": "Indian citizen, minimum age 18 years, having a viable non-farm business plan.",
+    "benefits": "Loans up to 10 Lakhs without collateral under Shishu, Kishore, and Tarun categories.",
+    "documents_required": "Aadhaar Card, PAN Card, Business address proof, 6 months bank statement.",
+    "official_portal": "https://www.mudra.org.in"
+  },
+  {
+    "scheme_name": "PM Kisan Samman Nidhi (PM-KISAN)",
+    "category": "Agriculture / Direct Benefit Transfer",
+    "target_group": "Small and marginal farmers",
+    "eligibility": "Landholding farmer families with cultivable land in their names.",
+    "benefits": "Direct income support of Rs 6,000 per year in 3 equal installments of Rs 2,000.",
+    "documents_required": "Aadhaar Card, Land ownership records (Pattadar Passbook), Active bank account linked with Aadhaar.",
+    "official_portal": "https://pmkisan.gov.in"
+  },
+  {
+    "scheme_name": "Post Matric Scholarship Scheme",
+    "category": "Education",
+    "target_group": "SC/ST/OBC college students",
+    "eligibility": "Students pursuing post-matriculation courses with family annual income under 2.5 Lakhs.",
+    "benefits": "Tuition fee reimbursement and monthly maintenance allowance.",
+    "documents_required": "Income Certificate, Caste Certificate, Previous qualification memo, College admission slip, Aadhaar.",
+    "official_portal": "https://scholarships.gov.in"
+  }
+]
